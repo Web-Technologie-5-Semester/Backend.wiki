@@ -12,7 +12,7 @@ Dazu gehören:
 
 -   Bestellungen tätigen, 
 
--   Produktgruppierung: Bücher, Filme, Videospiele, Brettspiele, Musik/CD 
+-   Produktgruppierung für Bücher: Genre, Autor, Jahr,...
 
 -   Bestätigungsmail  
 
