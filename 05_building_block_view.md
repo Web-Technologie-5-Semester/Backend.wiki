@@ -4,4 +4,4 @@
 
 # Datenbankmodell
 
-![Entity Realtionship Diagram](./images/Entity-relationship-diagram.drawio.svg)
+![Entity Realtionship Diagram](./images/Entitiy-realtionship-diagram.drawio.svg)
