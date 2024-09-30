@@ -24,8 +24,6 @@ Dazu gehören:
 - fachliche Korrektheit,
 - freie Themenwahl
 - Bestandteile: Datenbank, Backend, Frontend
-- Frontend: Vue
-- Datenbank: postgresql, pgAdmin 
 
 ## Qualitätsziele {#_qualit_tsziele}
 
